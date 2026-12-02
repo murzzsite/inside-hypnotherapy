@@ -330,6 +330,10 @@ ul { list-style: none; }
 }
 @media (max-width: 560px) {
   .header__phone span { display: none; }
+  .header__actions { gap: 12px; }
+  .header__actions .btn--primary { display: none; }
+  .logo__text { font-size: 20px; }
+  .header__inner { gap: 10px; }
   .hero__stats { grid-template-columns: repeat(3, 1fr); gap: 16px; }
   .hero__cta .btn { flex: 1; }
 }
